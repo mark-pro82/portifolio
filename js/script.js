@@ -112,10 +112,10 @@ function initParticleBackground() {
             particles.push({
                 x: Math.random() * width,
                 y: Math.random() * height,
-                radius: Math.random() * 2 + 0.5,
+                radius: Math.random() * 3 + 1.5,
                 speedX: (Math.random() - 0.5) * 0.5,
                 speedY: (Math.random() - 0.5) * 0.5,
-                opacity: Math.random() * 0.5 + 0.2
+                opacity: Math.random() * 0.5 + 1
             });
         }
     }
@@ -145,7 +145,7 @@ function initParticleBackground() {
                 Math.PI * 2
             );
 
-            ctx.fillStyle = `rgba(120, 100, 255, ${particle.opacity})`;
+            ctx.fillStyle = `rgba(180, 180, 180, ${particle.opacity})`;
             ctx.fill();
         });
 
