@@ -115,7 +115,7 @@ function initParticleBackground() {
                 radius: Math.random() * 3 + 1.5,
                 speedX: (Math.random() - 0.5) * 0.5,
                 speedY: (Math.random() - 0.5) * 0.5,
-                opacity: Math.random() * 0.5 + 1
+                opacity: Math.random() * 0.5 + 0.7
             });
         }
     }
